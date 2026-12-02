@@ -7,7 +7,7 @@
     },
     "backend": {
       "root": "backend",
-     "entrypoint": "app.py:app"
+      "entrypoint": "app:app"
     }
   },
   "rewrites": [
