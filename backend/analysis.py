@@ -7,8 +7,17 @@ so beginners can easily follow every calculation and business formula.
 """
 
 from pathlib import Path
+import os
 import numpy as np
 import pandas as pd
+
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+
+OUTPUT_DIR = (
+    Path("/tmp/coffee-outputs")
+    if os.getenv("VERCEL")
+    else PROJECT_DIR / "outputs"
+)
 
 # Resolve project root directory (one level above /backend)
 BASE_DIR = Path(__file__).resolve().parent
