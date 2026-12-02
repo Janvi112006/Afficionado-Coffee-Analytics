@@ -11,9 +11,9 @@ import numpy as np
 import pandas as pd
 
 # Resolve project root directory (one level above /backend)
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
-OUTPUT_DIR = BASE_DIR / "outputs"
+EXCEL_FILE = DATA_DIR / "Afficionado Coffee Roasters.xlsx"
 
 EXCEL_FILE = DATA_DIR / "Afficionado Coffee Roasters.xlsx"
 CSV_FILE = DATA_DIR / "Afficionado Coffee Roasters.csv"
