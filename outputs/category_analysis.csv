@@ -1,0 +1,10 @@
+product_category,revenue,units_sold,transactions,product_count,revenue_share_pct,avg_price,rank
+Coffee,269952.45,89250,58416,21,38.63,3.02,1
+Tea,196405.95,69737,45449,16,28.11,2.82,2
+Bakery,82315.64,23214,22796,11,11.78,3.55,3
+Drinking Chocolate,72416.0,17457,11468,4,10.36,4.15,4
+Coffee beans,40085.25,1828,1753,10,5.74,21.93,5
+Branded,13607.0,776,747,3,1.95,17.53,6
+Loose Tea,11213.6,1210,1210,8,1.6,9.27,7
+Flavours,8408.8,10511,6790,4,1.2,0.8,8
+Packaged Chocolate,4407.64,487,487,3,0.63,9.05,9

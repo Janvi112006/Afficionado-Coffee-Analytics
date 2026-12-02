@@ -1,0 +1,11 @@
+metric,value
+source_file,Afficionado Coffee Roasters.xlsx
+raw_rows,149116
+clean_rows,149116
+rows_removed,0
+total_missing_cells,0
+exact_duplicates,0
+duplicate_transaction_ids,0
+non_positive_qty_rows,0
+non_positive_price_rows,0
+years_present,2025

@@ -1,0 +1,81 @@
+product_id,product_detail,product_category,product_type,revenue,units_sold,transactions,avg_unit_price,avg_selling_price,revenue_contribution_pct,revenue_score,volume_score,efficiency_score,revenue_rank,volume_rank,cumulative_revenue,cumulative_share_pct,segment,within_80_pct
+61,Sustainably Grown Organic Lg,Drinking Chocolate,Hot chocolate,21151.75,4453,2961,4.75,4.75,3.03,100.0,94.58,97.83,1,11,21151.75,3.03,Hero Product,True
+59,Dark chocolate Lg,Drinking Chocolate,Hot chocolate,21006.0,4668,3029,4.5,4.5,3.01,99.31,99.15,99.25,2,2,42157.75,6.03,Hero Product,True
+39,Latte Rg,Coffee,Barista Espresso,19112.25,4497,2896,4.25,4.25,2.73,90.36,95.52,92.42,3,8,61270.0,8.77,Hero Product,True
+41,Cappuccino Lg,Coffee,Barista Espresso,17641.75,4151,2772,4.25,4.25,2.52,83.41,88.17,85.31,4,35,78911.75,11.29,Hero Product,True
+55,Morning Sunrise Chai Lg,Tea,Brewed Chai tea,17384.0,4346,2830,4.0,4.0,2.49,82.19,92.31,86.24,5,19,96295.75,13.78,Hero Product,True
+38,Latte,Coffee,Barista Espresso,17257.5,4602,2990,3.75,3.75,2.47,81.59,97.75,88.05,6,4,113553.25,16.25,Hero Product,True
+36,Jamaican Coffee River Lg,Coffee,Premium brewed coffee,16481.25,4395,2911,3.75,3.75,2.36,77.92,93.35,84.09,7,15,130034.5,18.61,Hero Product,True
+60,Sustainably Grown Organic Rg,Drinking Chocolate,Hot chocolate,16233.75,4329,2842,3.75,3.75,2.32,76.75,91.95,82.83,8,20,146268.25,20.93,Hero Product,True
+40,Cappuccino,Coffee,Barista Espresso,15997.5,4266,2793,3.75,3.75,2.29,75.63,90.61,81.62,9,25,162265.75,23.22,Hero Product,True
+27,Brazilian Lg,Coffee,Organic brewed coffee,15109.5,4317,2771,3.5,3.5,2.16,71.43,91.69,79.53,10,22,177375.25,25.38,Hero Product,True
+33,Ethiopia Lg,Coffee,Gourmet brewed coffee,14794.5,4227,2741,3.5,3.5,2.12,69.94,89.78,77.88,11,27,192169.75,27.5,Hero Product,True
+58,Dark chocolate Rg,Drinking Chocolate,Hot chocolate,14024.5,4007,2636,3.5,3.5,2.01,66.3,85.11,73.82,12,39,206194.25,29.51,Hero Product,True
+57,Spicy Eye Opener Chai Lg,Tea,Brewed Chai tea,13652.4,4404,2951,3.1,3.1,1.95,64.55,93.54,76.15,13,14,219846.65,31.46,Hero Product,True
+32,Ethiopia Rg,Coffee,Gourmet brewed coffee,13179.0,4393,2866,3.0,3.0,1.89,62.31,93.31,74.71,14,16,233025.65,33.35,Hero Product,True
+26,Brazilian Rg,Coffee,Organic brewed coffee,13155.0,4385,2904,3.0,3.0,1.88,62.19,93.14,74.57,15,17,246180.65,35.23,Hero Product,True
+45,Peppermint Lg,Tea,Brewed herbal tea,13050.0,4350,2857,3.0,3.0,1.87,61.7,92.4,73.98,16,18,259230.65,37.1,Hero Product,True
+49,English Breakfast Lg,Tea,Brewed Black tea,12927.0,4309,2852,3.0,3.0,1.85,61.12,91.53,73.28,17,24,272157.65,38.95,Hero Product,True
+51,Earl Grey Lg,Tea,Brewed Black tea,12735.0,4245,2702,3.0,3.0,1.82,60.21,90.17,72.19,18,26,284892.65,40.77,Hero Product,True
+47,Serenity Green Tea Lg,Tea,Brewed Green tea,12660.0,4220,2750,3.0,3.0,1.81,59.85,89.63,71.76,19,28,297552.65,42.58,Hero Product,True
+30,Columbian Medium Roast Lg,Coffee,Gourmet brewed coffee,12585.0,4195,2731,3.0,3.0,1.8,59.5,89.1,71.34,20,30,310137.65,44.38,Hero Product,True
+53,Traditional Blend Chai Lg,Tea,Brewed Chai tea,12522.0,4174,2716,3.0,3.0,1.79,59.2,88.66,70.98,21,32,322659.65,46.17,Hero Product,True
+37,Espresso shot,Coffee,Barista Espresso,12495.0,4165,2730,3.0,3.0,1.79,59.07,88.47,70.83,22,34,335154.65,47.96,Hero Product,True
+35,Jamaican Coffee River Rg,Coffee,Premium brewed coffee,12455.8,4018,2594,3.1,3.1,1.78,58.89,85.34,69.47,23,37,347610.45,49.74,Hero Product,True
+43,Lemon Grass Lg,Tea,Brewed herbal tea,12267.0,4089,2647,3.0,3.0,1.76,58.0,86.85,69.54,24,36,359877.45,51.5,Hero Product,True
+24,Our Old Time Diner Blend Lg,Coffee,Drip coffee,11991.0,3997,2664,3.0,3.0,1.72,56.69,84.9,67.97,25,40,371868.45,53.21,Hero Product,True
+50,Earl Grey Rg,Tea,Brewed Black tea,11770.0,4708,3053,2.5,2.5,1.68,55.65,100.0,73.39,26,1,383638.45,54.9,Hero Product,True
+8,Civet Cat,Coffee beans,Premium Beans,11700.0,260,190,45.0,45.0,1.67,55.31,5.52,35.39,27,58,395338.45,56.57,Premium / Niche,True
+71,Chocolate Croissant,Bakery,Pastry,11625.98,3096,3076,3.7551950585175553,3.76,1.66,54.96,65.76,59.28,28,42,406964.43,58.24,Premium / Niche,True
+54,Morning Sunrise Chai Rg,Tea,Brewed Chai tea,11607.5,4643,3026,2.5,2.5,1.66,54.88,98.62,72.38,29,3,418571.93,59.9,Hero Product,True
+44,Peppermint Rg,Tea,Brewed herbal tea,11410.0,4564,2949,2.5,2.5,1.63,53.94,96.94,71.14,30,5,429981.93,61.53,Hero Product,True
+29,Columbian Medium Roast Rg,Coffee,Gourmet brewed coffee,11367.5,4547,3013,2.5,2.5,1.63,53.74,96.58,70.88,31,6,441349.43,63.16,Hero Product,True
+52,Traditional Blend Chai Rg,Tea,Brewed Chai tea,11280.0,4512,2955,2.5,2.5,1.61,53.33,95.84,70.33,32,7,452629.43,64.77,Hero Product,True
+46,Serenity Green Tea Rg,Tea,Brewed Green tea,11192.5,4477,2921,2.5,2.5,1.6,52.92,95.09,69.79,33,10,463821.93,66.37,Hero Product,True
+23,Our Old Time Diner Blend Rg,Coffee,Drip coffee,11025.0,4410,2894,2.5,2.5,1.58,52.12,93.67,68.74,34,13,474846.93,67.95,Hero Product,True
+42,Lemon Grass Rg,Tea,Brewed herbal tea,10812.5,4325,2792,2.5,2.5,1.55,51.12,91.86,67.42,35,21,485659.43,69.5,Hero Product,True
+56,Spicy Eye Opener Chai Rg,Tea,Brewed Chai tea,10636.05,4171,2705,2.55,2.55,1.52,50.28,88.59,65.6,36,33,496295.48,71.02,Hero Product,True
+48,English Breakfast Rg,Tea,Brewed Black tea,10500.0,4200,2743,2.5,2.5,1.5,49.64,89.21,65.47,37,29,506795.48,72.52,Hero Product,True
+34,Jamaican Coffee River Sm,Coffee,Premium brewed coffee,9844.1,4018,2630,2.45,2.45,1.41,46.54,85.34,62.06,38,37,516639.58,73.93,Hero Product,True
+31,Ethiopia Sm,Coffee,Gourmet brewed coffee,9752.6,4433,2833,2.2,2.2,1.4,46.11,94.16,65.33,39,12,526392.18,75.33,Hero Product,True
+25,Brazilian Sm,Coffee,Organic brewed coffee,9482.0,4310,2814,2.2,2.2,1.36,44.83,91.55,63.52,40,23,535874.18,76.68,Hero Product,True
+22,Our Old Time Diner Blend Sm,Coffee,Drip coffee,8968.0,4484,2919,2.0,2.0,1.28,42.4,95.24,63.54,41,9,544842.18,77.97,Volume Driven,True
+78,Scottish Cream Scone,Bakery,Scone,8949.45,1985,1952,4.5086834016393444,4.51,1.28,42.31,42.16,42.25,42,51,553791.63,79.25,Low Impact,True
+87,Ouro Brasileiro shot,Coffee,Barista Espresso,8902.2,3262,2222,2.696219621962196,2.73,1.27,42.09,69.29,52.97,43,41,562693.83,80.52,Low Impact,True
+28,Columbian Medium Roast Sm,Coffee,Gourmet brewed coffee,8356.0,4178,2728,2.0,2.0,1.2,39.51,88.74,59.2,44,31,571049.83,81.72,Volume Driven,False
+72,Ginger Scone,Bakery,Scone,8011.61,2540,2324,3.183997418244406,3.15,1.15,37.88,53.95,44.31,45,46,579061.44,82.86,Low Impact,False
+79,Jumbo Savory Scone,Bakery,Scone,7626.62,2028,2008,3.7607669322709163,3.76,1.09,36.06,43.08,38.87,46,49,586688.06,83.96,Low Impact,False
+73,Almond Croissant,Bakery,Pastry,7168.13,1911,1903,3.7509879138202837,3.75,1.03,33.89,40.59,36.57,47,54,593856.19,84.98,Low Impact,False
+75,Croissant,Bakery,Pastry,6861.88,1954,1933,3.511836523538541,3.51,0.98,32.44,41.5,36.06,48,52,600718.07,85.96,Low Impact,False
+70,Cranberry Scone,Bakery,Scone,6818.44,2092,2077,3.259359653346172,3.26,0.98,32.24,44.44,37.12,49,48,607536.51,86.94,Low Impact,False
+76,Chocolate Chip Biscotti,Bakery,Biscotti,6748.96,1924,1891,3.5079111581173983,3.51,0.97,31.91,40.87,35.49,50,53,614285.47,87.9,Low Impact,False
+69,Hazelnut Biscotti,Bakery,Biscotti,6608.01,2028,2009,3.258466898954704,3.26,0.95,31.24,43.08,35.98,51,49,620893.48,88.85,Low Impact,False
+74,Ginger Biscotti,Bakery,Biscotti,6436.56,1836,1811,3.505831032578686,3.51,0.92,30.43,39.0,33.86,52,55,627330.04,89.77,Low Impact,False
+81,I Need My Bean! T-shirt,Branded,Clothing,6163.0,221,221,27.8868778280543,27.89,0.88,29.14,4.69,19.36,53,60,633493.04,90.65,Low Impact,False
+77,Oatmeal Scone,Bakery,Scone,5460.0,1820,1812,3.0,3.0,0.78,25.81,38.66,30.95,54,56,638953.04,91.43,Low Impact,False
+9,Organic Decaf Blend,Coffee beans,Organic Beans,4657.5,206,206,22.609223300970875,22.61,0.67,22.02,4.38,14.96,55,64,643610.54,92.1,Low Impact,False
+6,Ethiopia,Coffee beans,Gourmet Beans,4578.0,218,218,21.0,21.0,0.66,21.64,4.63,14.84,56,62,648188.54,92.76,Low Impact,False
+83,I Need My Bean! Latte cup,Branded,Housewares,4509.0,315,304,14.325657894736842,14.31,0.65,21.32,6.69,15.47,57,57,652697.54,93.4,Low Impact,False
+1,Brazilian - Organic,Coffee beans,Organic Beans,3852.0,214,209,18.0,18.0,0.55,18.21,4.55,12.75,58,63,656549.54,93.95,Low Impact,False
+2,Our Old Time Diner Blend,Coffee beans,House blend Beans,3294.0,183,183,18.0,18.0,0.47,15.57,3.89,10.9,59,65,659843.54,94.42,Low Impact,False
+4,Primo Espresso Roast,Coffee beans,Espresso Beans,3067.5,150,150,20.45,20.45,0.44,14.5,3.19,9.98,60,73,662911.04,94.86,Low Impact,False
+82,I Need My Bean! Diner mug,Branded,Housewares,2935.0,240,222,12.247747747747749,12.23,0.42,13.88,5.1,10.37,61,59,665846.04,95.28,Low Impact,False
+7,Jamacian Coffee River,Coffee beans,Premium Beans,2883.5,146,146,19.75,19.75,0.41,13.63,3.1,9.42,62,76,668729.54,95.7,Low Impact,False
+3,Espresso Roast,Coffee beans,Espresso Beans,2492.75,169,169,14.75,14.75,0.36,11.79,3.59,8.51,63,66,671222.29,96.05,Low Impact,False
+65,Sugar Free Vanilla syrup,Flavours,Sugar free syrup,2324.0,2905,1811,0.8000000000000002,0.8,0.33,10.99,61.7,31.27,64,43,673546.29,96.38,Low Impact,False
+5,Columbian Medium Roast,Coffee beans,Gourmet Beans,2220.0,148,148,15.0,15.0,0.32,10.5,3.14,7.56,65,74,675766.29,96.7,Low Impact,False
+84,Chocolate syrup,Flavours,Regular syrup,2126.4,2658,1733,0.8,0.8,0.3,10.05,56.46,28.61,66,44,677892.69,97.01,Low Impact,False
+63,Carmel syrup,Flavours,Regular syrup,2060.8,2576,1725,0.8,0.8,0.29,9.74,54.72,27.73,67,45,679953.49,97.3,Low Impact,False
+21,Chili Mayan,Packaged Chocolate,Drinking Chocolate,1972.84,148,148,13.33,13.33,0.28,9.33,3.14,6.85,68,74,681926.33,97.58,Low Impact,False
+64,Hazelnut syrup,Flavours,Regular syrup,1897.6,2372,1521,0.7999999999999999,0.8,0.27,8.97,50.38,25.53,69,47,683823.93,97.86,Low Impact,False
+20,Sustainably Grown Organic,Packaged Chocolate,Organic Chocolate,1679.6,221,221,7.6,7.6,0.24,7.94,4.69,6.64,70,60,685503.53,98.1,Low Impact,False
+17,Morning Sunrise Chai,Loose Tea,Chai tea,1596.0,168,168,9.5,9.5,0.23,7.55,3.57,5.96,71,67,687099.53,98.32,Low Impact,False
+15,Serenity Green Tea,Loose Tea,Green tea,1470.75,159,159,9.25,9.25,0.21,6.95,3.38,5.52,72,69,688570.28,98.53,Low Impact,False
+13,English Breakfast,Loose Tea,Black tea,1440.95,161,161,8.95,8.95,0.21,6.81,3.42,5.45,73,68,690011.23,98.74,Low Impact,False
+12,Peppermint,Loose Tea,Herbal tea,1369.35,153,153,8.95,8.95,0.2,6.47,3.25,5.18,74,70,691380.58,98.94,Low Impact,False
+16,Traditional Blend Chai,Loose Tea,Chai tea,1369.35,153,153,8.95,8.95,0.2,6.47,3.25,5.18,75,70,692749.93,99.13,Low Impact,False
+11,Lemon Grass,Loose Tea,Herbal tea,1360.4,152,152,8.95,8.95,0.19,6.43,3.23,5.15,76,72,694110.33,99.33,Low Impact,False
+10,Guatemalan Sustainably Grown,Coffee beans,Green beans,1340.0,134,134,10.0,10.0,0.19,6.34,2.85,4.94,77,78,695450.33,99.52,Low Impact,False
+18,Spicy Eye Opener Chai,Loose Tea,Chai tea,1335.9,122,122,10.95,10.95,0.19,6.32,2.59,4.83,78,79,696786.23,99.71,Low Impact,False
+14,Earl Grey,Loose Tea,Black tea,1270.9,142,142,8.95,8.95,0.18,6.01,3.02,4.81,79,77,698057.13,99.89,Low Impact,False
+19,Dark chocolate,Packaged Chocolate,Drinking Chocolate,755.2,118,118,6.4,6.4,0.11,3.57,2.51,3.15,80,80,698812.33,100.0,Low Impact,False

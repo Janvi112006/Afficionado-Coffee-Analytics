@@ -1,0 +1,30 @@
+product_type,product_category,revenue,units_sold,transactions,product_count,revenue_share_pct,rank
+Barista Espresso,Coffee,91406.2,24943,16403,6,13.08,1
+Brewed Chai tea,Tea,77081.95,26250,17183,6,11.03,2
+Hot chocolate,Drinking Chocolate,72416.0,17457,11468,4,10.36,3
+Gourmet brewed coffee,Coffee,70034.6,25973,16912,6,10.02,4
+Brewed Black tea,Tea,47932.0,17462,11350,4,6.86,5
+Brewed herbal tea,Tea,47539.5,17328,11245,4,6.8,6
+Premium brewed coffee,Coffee,38781.15,12431,8135,3,5.55,7
+Organic brewed coffee,Coffee,37746.5,13012,8489,3,5.4,8
+Scone,Bakery,36866.12,10465,10173,5,5.28,9
+Drip coffee,Coffee,31984.0,12891,8477,3,4.58,10
+Pastry,Bakery,25655.99,6961,6912,3,3.67,11
+Brewed Green tea,Tea,23852.5,8697,5671,2,3.41,12
+Biscotti,Bakery,19793.53,5788,5711,3,2.83,13
+Premium Beans,Coffee beans,14583.5,406,336,2,2.09,14
+Organic Beans,Coffee beans,8509.5,420,415,2,1.22,15
+Housewares,Branded,7444.0,555,526,2,1.07,16
+Gourmet Beans,Coffee beans,6798.0,366,366,2,0.97,17
+Clothing,Branded,6163.0,221,221,1,0.88,18
+Regular syrup,Flavours,6084.8,7606,4979,3,0.87,19
+Espresso Beans,Coffee beans,5560.25,319,319,2,0.8,20
+Chai tea,Loose Tea,4301.25,443,443,3,0.62,21
+House blend Beans,Coffee beans,3294.0,183,183,1,0.47,22
+Herbal tea,Loose Tea,2729.75,305,305,2,0.39,23
+Drinking Chocolate,Packaged Chocolate,2728.04,266,266,2,0.39,24
+Black tea,Loose Tea,2711.85,303,303,2,0.39,25
+Sugar free syrup,Flavours,2324.0,2905,1811,1,0.33,26
+Organic Chocolate,Packaged Chocolate,1679.6,221,221,1,0.24,27
+Green tea,Loose Tea,1470.75,159,159,1,0.21,28
+Green beans,Coffee beans,1340.0,134,134,1,0.19,29
